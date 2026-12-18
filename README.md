@@ -14,14 +14,15 @@
 
 | 平台 | 文件 | 说明 |
 | --- | --- | --- |
-| Windows + Android | `樱花消消乐-电脑和安卓双端版.zip` | 解压后按里面的「先读我.txt」选对应版本 |
-| Windows 电脑 | `樱花消消乐.exe` | Windows 10 / 11，需要 .NET Framework 4.6.2+ 和 Microsoft Edge WebView2 运行时 |
-| 安卓手机 / 平板 | `樱花消消乐.apk` | Android 8.0+（minSdk 26），约 1.6 MB，v2/v3 签名 |
-| 网页 | `樱花消消乐.html` | 单个 HTML 文件，双击就能在浏览器里玩，完全离线 |
-| 手机扫码 | `樱花消消乐-手机扫码.exe` | 电脑开个窗口显示二维码，同一 Wi-Fi 下手机扫码就玩（局域网） |
-| 源码 | `樱花消消乐-源码和美术素材.zip` | 可编辑的 JS 源码、美术素材和提示词 |
+| Windows + Android | `SakuraTown-v1.0.0-windows-android.zip` | 双端包（原「樱花消消乐-电脑和安卓双端版.zip」）：解压后按里面的「先读我.txt」选对应版本 |
+| Windows 电脑 | `SakuraTown-v1.0.0-windows.exe` | Windows 10 / 11，需要 .NET Framework 4.6.2+ 和 Microsoft Edge WebView2 运行时 |
+| 安卓手机 / 平板 | `SakuraTown-v1.0.0-android.apk` | Android 8.0+（minSdk 26），约 1.6 MB，v2/v3 签名 |
+| 网页 | `SakuraTown-v1.0.0-web.html` | 单个 HTML 文件，双击就能在浏览器里玩，完全离线 |
+| 手机扫码 | `SakuraTown-v1.0.0-scan-qr-windows.exe` | 电脑开个窗口显示二维码，同一 Wi-Fi 下手机扫码就玩（局域网） |
+| 源码 | `SakuraTown-v1.0.0-source.zip` | 可编辑的 JS 源码、美术素材和提示词 |
 
-> `樱花消消乐.exe` 没有商业代码签名（个人项目），Windows 可能提示「未知发布者」。
+> Release 里的文件名是 ASCII（GitHub 会丢掉资源文件名里的中文），内容与原版一致。
+> `SakuraTown-v1.0.0-windows.exe` 没有商业代码签名（个人项目），Windows 可能提示「未知发布者」。
 > APK 使用自签名证书（APK Signature Scheme v2 / v3）。
 
 ## 玩法
