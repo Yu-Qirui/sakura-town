@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#ffe1e8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>樱花消消乐 · 小萝的樱花小镇</title>
+<link id="favicon" rel="icon" href="data:,">
+<style>@@STYLE@@</style>
+</head>
+<body>
+<div id="scene" aria-hidden="true"></div>
+<div id="petals" aria-hidden="true"></div>
+<div id="view">
+  <header>
+    <h1 id="logo"><span class="sr">樱花消消乐</span><canvas id="wordmark" aria-hidden="true"></canvas></h1>
+    <nav id="nav" aria-label="游戏选项">
+      <button class="btn" data-skin="cream" id="music" aria-label="背景音乐" title="背景音乐" aria-pressed="true"><canvas data-icon="music"></canvas></button>
+      <button class="btn" data-skin="cream" id="help" aria-label="玩法说明" title="玩法说明"><canvas data-icon="help"></canvas></button>
+      <button class="btn" data-skin="cream" id="settings" aria-label="设置" title="设置"><canvas data-icon="gear"></canvas></button>
+    </nav>
+  </header>
+  <main>
+    <div id="modes" data-skin="modes" role="group" aria-label="消除方式">
+      <button class="mode" data-skin="rose" id="swap" aria-pressed="true"><canvas data-icon="swap"></canvas><span>滑动三消</span></button>
+      <button class="mode" data-skin="plain" id="tap" aria-pressed="false"><canvas data-icon="tap"></canvas><span>点按爆破</span></button>
+    </div>
+    <section id="panel" data-skin="panel" aria-label="我的成绩">
+      <div class="score">
+        <div class="scoreTitle"><canvas data-icon="star"></canvas><span>当前得分</span></div>
+        <div class="digits"><canvas id="points" role="img" aria-label="0 分"></canvas></div>
+      </div>
+      <span class="divide"></span>
+      <button id="record" aria-label="查看连消纪录和回放" title="查看纪录和回放"><canvas data-icon="crown"></canvas><span>最高连消</span><b id="best">0</b><span class="chevron"></span></button>
+    </section>
+    <div id="playArea">
+      <canvas id="frame" aria-hidden="true"></canvas>
+      <canvas id="board" tabindex="0" role="application" aria-label="八乘八消除棋盘。用方向键移动，空格或回车选择，也可拖动棋子。" aria-describedby="keyIntro"></canvas>
+    </div>
+    <div id="tools">
+      <button class="tool btn" id="hint" data-skin="cream" title="提示一步"><canvas data-icon="hint"></canvas><span>提示</span></button>
+      <button class="tool btn" id="fever" data-skin="cream" aria-label="樱花爆发" title="消除 70 颗点心后，点击清屏">
+        <canvas data-icon="flower"></canvas>
+        <span class="energyText"><span class="energyRow"><b id="powerName">樱花爆发</b><span id="energyValue">0 / 70</span></span><span class="meter"><i id="energyFill"></i></span></span>
+      </button>
+      <button class="tool btn" id="mix" data-skin="cream" title="重新排列棋子"><canvas data-icon="mix"></canvas><span>洗牌</span></button>
+    </div>
+    <div id="bubble" data-skin="bubble"><span id="speech">把彩虹球和火箭换一下吧！</span><i></i></div>
+    <button id="companion" aria-label="和小萝打招呼" title="和小萝打招呼"><span id="foot"></span><canvas id="luo"></canvas></button>
+    <div id="replayBar" hidden><button class="btn" id="stopReplay" data-skin="cream"><canvas data-icon="back"></canvas>结束回放</button></div>
+    <p class="sr" id="keyIntro">滑动三消时，交换相邻的两颗点心。点按爆破时，选择两颗或更多相连的同色点心。按 H 查看提示，按 R 洗牌，按 F 释放蓄满的樱花爆发。</p>
+    <div class="sr" id="live" role="status" aria-live="polite"></div>
+  </main>
+</div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="combo" hidden><span id="comboText"></span><strong id="comboSub"></strong></div>
+<div id="toast" role="status" hidden></div>
+<dialog id="sheet" aria-labelledby="sheetTitle">
+  <div class="sheetTop"><canvas id="sheetIcon" data-icon="help"></canvas><h2 id="sheetTitle"></h2><button class="btn" id="close" data-skin="flat" aria-label="关闭"><canvas data-icon="close"></canvas></button></div>
+  <div id="sheetBody"></div>
+</dialog>
+<div hidden><img id="pieces" alt="" src="data:image/webp;base64,@@SWEETS@@"><img id="actorImage" alt="" src="data:image/webp;base64,@@LUO@@"></div>
+<noscript>请使用支持 JavaScript 的浏览器打开《樱花消消乐》。</noscript>
+<script>
+'use strict';
+(()=>{
+@@SCRIPT@@
+})();
+</script>
+</body>
+</html>

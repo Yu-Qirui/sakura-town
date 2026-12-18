@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">樱花消消乐</string>
+    <color name="blossom">#FFB8C9</color>
+    <color name="cream">#FFEDF1</color>
+    <style name="GameBase" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#E94175</item>
+        <item name="android:windowBackground">@color/cream</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">@color/cream</item>
+        <item name="android:navigationBarColor">@color/cream</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="GameTheme" parent="@style/GameBase" />
+</resources>

@@ -1,0 +1,16 @@
+html,body{overscroll-behavior:none;-webkit-text-size-adjust:100%}
+#board,#view,#luo,#tools{user-select:none;-webkit-user-drag:none}
+.sheet-open #view,.sheet-open #fx{pointer-events:none}
+.sheet-open #sheet{display:block;position:fixed;inset:0;margin:auto;z-index:10;height:max-content;box-shadow:0 3px #62253f,0 0 0 100vmax #42173370}
+#sheet:not([open]){display:none}
+@supports not (font-size:1cqw){
+  .scoreTitle{font-size:calc(var(--score-unit,2px)*7.6)}
+  .score{gap:calc(var(--score-unit,2px)*3)}
+  .digits{height:calc(var(--score-unit,2px)*17)}
+  .divide{height:2px;margin:5px auto}
+  #record{font-size:calc(var(--score-unit,2px)*7)}
+  .portrait .score{gap:calc(var(--score-unit,3px)*1.5)}
+  .portrait .scoreTitle,.portrait #record{font-size:calc(var(--score-unit,3px)*3.3)}
+  .portrait .digits{height:calc(var(--score-unit,3px)*5.4);width:calc(var(--score-unit,3px)*27)}
+  .portrait .divide{margin:auto 4px}
+}

@@ -1,0 +1,12 @@
+outputs/
+node_modules/
+
+# native build dependencies (large, downloaded separately)
+work/native/deps/
+work/native/stage/
+work/native/sdk/
+work/native/avd/
+work/native/emutmp/
+work/native/private/
+work/native/verify/*.png
+work/native/verify/*.exe
